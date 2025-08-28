@@ -1,0 +1,15 @@
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+for i in range(10):
+    num = generate_random_number()
+    print(f"Random number {i+1}: {num}") 
+
+colors = ['red', 'blue', 'green', 'yellow']
+random_color = random.choice(colors)
+print(f"Random color: {random_color}")
+
+random_string = ''.join(random.choices('abcdefghijklmnopqrstuvwxyz', k=5))
+print(f"Random string: {random_string}")
